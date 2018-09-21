@@ -23,3 +23,27 @@ To design a machine which is stable, automated, user friendly, safe to use, cost
 |2. Selection of the pattern|2. Making of the designs on the object|
 |3. Selection of the colour for the pattern|3. Machine will alert the user after completion of the process|
 
+# Task 2.6: Complete the morphological chart by exploring the other alternative means of achieving the sub functions. (You are allowed to use internet to explore means)
+| Functions  | Mean 1  | Mean 2  | Mean 3  | Mean 4  |
+|------------|---------|---------|---------|---------|
+|Display to select pattern and colour|LED|LCD|Remote operated|  -------  |
+|Working of the machine(pattern and colour)|Marker(motor with a RPM of )|Crayons(motor with a RPM of )|Paint| -------  |
+|Managing the resources|Sensor|Refill bottle|Change of crayon| -------  |
+|Completion of the process(Indication)|LED light|Buzzer(Beep sound)|Digital display| -------  |
+
+# Task 2.7: In the above table draw the selection path showing the concepts Draw the four conceptual models below.
+
+## Concept 1
+
+https://www.creativitybuzz.org/how-to-make-homework-writing-machine/
+![](https://clipartxtras.com/categories/view/ebc4559df6c0786313ac189c9d02ef9d283cd686/cnc-drawing-machine-diy.html)
+## Concept 2
+
+https://www.kickstarter.com/projects/1765367532/duograph-drawing-machine
+
+## Concept 3
+
+https://clipartxtras.com/categories/view/ebc4559df6c0786313ac189c9d02ef9d283cd686/cnc-drawing-machine-diy.html
+
+## Concept 4
+
