@@ -11,21 +11,15 @@ To design a machine which is stable, automated, user friendly, safe to use, cost
 
 | Use case      | sub function list |
 |-----------------|--------------------|
-| Display to select pattern and color |a) Once the object is placed, the machine allows the user to select patterns .b)After the pattern is selected, machine allows the user to select color for the same.|
-| Working of the machine(pattern making) | a)When our machine is using a marker to make design, the motor in the machine will be rotating with a RPM of b)When our machine is using a crayon to make design, the motor in the machine will be rotating with a RPM of |
-|Managing the resources|a)The machine shall sense the presence of the object and then the process begins.b)Also, the machine shall indicate if the resource (ink/crayon) is running out of supply.|
+|1) Display to select pattern and color |a) Once the object is placed, the machine allows the user to select patterns .b)After the pattern is selected, machine allows the user to select color for the same.|
+|2) Working of the machine(pattern making) | a)When our machine is using a marker to make design, the motor in the machine will be rotating with a RPM of b)When our machine is using a crayon to make design, the motor in the machine will be rotating with a RPM of |
+|3)Managing the resources|a)The machine shall sense the presence of the object and then the process begins.b)Also, the machine shall indicate if the resource (ink/crayon) is running out of supply.|
+|4)Completion of the process|a)	Finally, when the process is completed, the machine shall notify the user about the completion of the process with an indication.|
 
-
-
-
-
-|
-                            
-
-  
-
-
-
- 
-
+# Task 2.4: List the inputs, outputs of the system and represent black box model
+|   Inputs    |  Outputs   |
+|-------------|------------|
+|1. Placing the object|1. Sensing of the object by the machine|
+|2. Selection of the pattern|2. Making of the designs on the object|
+|3. Selection of the colour for the pattern|3. Machine will alert the user after completion of the process|
 
